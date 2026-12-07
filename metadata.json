@@ -1,0 +1,6 @@
+{
+  "name": "SportSphere",
+  "description": "Integrated Sports Complex Management System for court bookings, memberships, equipment loans, classes, and analytics in Yangon, Myanmar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
